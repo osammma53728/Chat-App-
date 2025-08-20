@@ -1,6 +1,6 @@
 # 📱 Chat App (Flutter + Firebase)
 
-A simple real-time chat application built with **Flutter** and **Firebase (Authentication + Cloud Firestore)**.  
+A real-time chat application built with **Flutter** and **Firebase (Authentication + Cloud Firestore)**.  
 Users can register, log in, and chat with each other in real time.
 
 ---
